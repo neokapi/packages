@@ -1,0 +1,36 @@
+Package: kapi-cli
+Architecture: amd64
+Version: 1.4.0
+Priority: optional
+Section: utils
+Maintainer: neokapi <release-bot@neokapi.dev>
+Installed-Size: 83878
+Filename: pool/kapi-cli_1.4.0_amd64.deb
+Size: 32505776
+MD5sum: 4d492d2fd4e3f8e3bea2dfa91dff7bc7
+SHA1: 432e72f3339df19a7e777e548ae78f29a6340ec3
+SHA256: 34d58b9ca585537a4c5235fa21c410c2eb230d370ed4a1e2e149d93ad140ffd2
+SHA512: 31ffdbf44c3f72779b58d57497bce70058e291b689e1f2c48a96b18e8a16ecdca0c48c40cf8e5cd31718eb5cdc540a47295676a1be4328517e8c2a057e67469d
+Homepage: https://github.com/neokapi/neokapi
+Description: Format-aware content engine — parsing into one content model, concurrent
+ pipelines, and pluggable tools. Installs the kapi CLI plus the
+ kgrep / ksed / kcat / kconv toolbox aliases (busybox-style symlinks).
+
+Package: kapi-cli
+Architecture: arm64
+Version: 1.4.0
+Priority: optional
+Section: utils
+Maintainer: neokapi <release-bot@neokapi.dev>
+Installed-Size: 77123
+Filename: pool/kapi-cli_1.4.0_arm64.deb
+Size: 29819260
+MD5sum: 40569370ed70c8c742ef6568aff7d9f1
+SHA1: 68646773e41b5a1dd7b78c55c70a379796bc9caa
+SHA256: 6c67aa8a611fc526dc5ab8b87c5a721d9ce0d119d9e68494a6df602fbf2cb89c
+SHA512: c0a9a66d7b490353f6aa8f86f48e45a77ec8587d1577d1b0af09b7e1ef9b60b8d29ad0d440acef6fad8cfbc429428237f77248c4ae1da89c2c00cebd8576d2ce
+Homepage: https://github.com/neokapi/neokapi
+Description: Format-aware content engine — parsing into one content model, concurrent
+ pipelines, and pluggable tools. Installs the kapi CLI plus the
+ kgrep / ksed / kcat / kconv toolbox aliases (busybox-style symlinks).
+

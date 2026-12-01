@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 01 Dec 2026 21:47:59 +0000
+Label: neokapi
+Origin: neokapi
+Suite: stable
+MD5Sum:
+ 33fc5ae7714a235ff263af49f2775f35             1554 Packages
+ f2ad8c7d5080545798caad57563bf300              765 Packages.gz
+ 108ef0f25e07304960bbbdf04aeac7be              144 Release
+SHA1:
+ 548ace1c59a4fe01c4d869bc5592a86f409d2cb6             1554 Packages
+ fac65176a468a90747783acccf25bfe42825d761              765 Packages.gz
+ 980c2b1e1f6be433ba2c73b6ecfcf686176f4c81              144 Release
+SHA256:
+ 5bd841788f60a245e52bb03052d0fc301d134b1545f107eb77270ee2d2e328b2             1554 Packages
+ b3a21de416ca588aecd46ca8b12f5b97a2cfd36d35101e8103288754025a81ae              765 Packages.gz
+ 02367bb273446100015ba9c98a932d88c332a13857f1fdda76ef3bf1d324b3a2              144 Release
+SHA512:
+ 263c532899abfa64402fa40646c785979f0b961595d4f07951064675639e4e402b84789df31563532fdef2b5d00fccaac839d960e6957c1202504443169b429a             1554 Packages
+ 401382165505c64c2ac793d936611572348448893042b28a3eb9c3ae2c16fe532226ce2b75d6090ae4ea7d816785db23dc797faca4f01810e7b9704121b116cd              765 Packages.gz
+ cb3530892b16f7d72fe4a98e975df43f593995f0ab05da90d9cab9635badea505edda25a5d60463193e52e6214068ba2f24ea23a38ef2aa97e5d33da02d4b1d7              144 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEoPBEvh7HmbputpbuZB+0x7jd4awFAmsPQI8ACgkQZB+0x7jd
+4awe1A//ZGxroyeUbg2lEwcAfrt3vvELvPlkgtel5LXZka6K5HLRFlU4RiSu7+9K
+gUzyfNGBLyHysF9j4YDJKAftecZ4oc5O2vpwbqPfTU3nhFPGRsuFK0ycNdAuquYX
+g8dYE5r2xUwNj9gXd7Qx4Sy2lp6ALptSs1cVqjiuTFDMfdCKY+ohQHHVA4gYYJAF
+Jq4aev8NdTzk4PLIg6ix0WuUseTuH7iCZF3GzV4S97cJhqMcdFKSrrcGWEM7Jz2V
+6/m08bGfHDy4PUol7HeFO2OmU08vp29ZbmOU5kuBqLnda3j5EXuXi+o8ke12P/Tz
+gB72CsdDUvtwEojcc9w3JD2D8Q5mQrYp8xz2YD7h+yYa5SfsumEdBsgEGfCGMVJ/
+RH4Gmnq1nDi6UWTL29VEQZxcp8sqE6/yTEwsMa84b9vbOexEeGpz4lFFoLWnBPPH
+KnCZLrHaLhB1/UiJes6YGezSsYvp2qH48KcsfceaFEsfJXAeKc34MUPdnJNkpqjs
+xE4hLDntgvOoQq6AULBTbD2ja4EKQCM/gFFPwF8GgNSuMUELYOs4l3+CN6BHawX8
+9VAdKr/OLW+sA/Hxp8QolYBLJLRSn+1LCJj1IetTnvG1y0/MIFLTS21rCjD+CVtD
+Xppi61hqDOO9TlwdBoB1KnTL0xUyoP9J1dZYoSnbIA2fd424Q9w=
+=DOab
+-----END PGP SIGNATURE-----

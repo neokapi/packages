@@ -1,0 +1,23 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 01 Dec 2026 21:47:59 +0000
+Label: neokapi
+Origin: neokapi
+Suite: stable
+MD5Sum:
+ 33fc5ae7714a235ff263af49f2775f35             1554 Packages
+ f2ad8c7d5080545798caad57563bf300              765 Packages.gz
+ 108ef0f25e07304960bbbdf04aeac7be              144 Release
+SHA1:
+ 548ace1c59a4fe01c4d869bc5592a86f409d2cb6             1554 Packages
+ fac65176a468a90747783acccf25bfe42825d761              765 Packages.gz
+ 980c2b1e1f6be433ba2c73b6ecfcf686176f4c81              144 Release
+SHA256:
+ 5bd841788f60a245e52bb03052d0fc301d134b1545f107eb77270ee2d2e328b2             1554 Packages
+ b3a21de416ca588aecd46ca8b12f5b97a2cfd36d35101e8103288754025a81ae              765 Packages.gz
+ 02367bb273446100015ba9c98a932d88c332a13857f1fdda76ef3bf1d324b3a2              144 Release
+SHA512:
+ 263c532899abfa64402fa40646c785979f0b961595d4f07951064675639e4e402b84789df31563532fdef2b5d00fccaac839d960e6957c1202504443169b429a             1554 Packages
+ 401382165505c64c2ac793d936611572348448893042b28a3eb9c3ae2c16fe532226ce2b75d6090ae4ea7d816785db23dc797faca4f01810e7b9704121b116cd              765 Packages.gz
+ cb3530892b16f7d72fe4a98e975df43f593995f0ab05da90d9cab9635badea505edda25a5d60463193e52e6214068ba2f24ea23a38ef2aa97e5d33da02d4b1d7              144 Release
