@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sat, 26 Dec 2026 00:24:53 +0000
+Date: Sun, 27 Dec 2026 04:13:54 +0000
 Label: neokapi
 Origin: neokapi
 Suite: stable
 MD5Sum:
- 7f27ecd5cf483dc7bf8a4b42bccc27de             3058 Packages
- 52460a23801a907a5cde22bc69e646d1             1265 Packages.gz
- d29bf603a24cc823392685aedc645b85              144 Release
+ 068bb4987a58b1ae62eef5af906f4c9b             4562 Packages
+ 1aaa96be2fe8e19fa73f5b242981e05d             1648 Packages.gz
+ 68a4eef589af1d474e1f6241419d97b2              144 Release
 SHA1:
- 1d7b8fca7ec62bac1ce0545b921b29c543aae2e2             3058 Packages
- 9071dc5669d5b80be1fa1cd0ca3a79d7b47b9511             1265 Packages.gz
- 7e664e12281992c6b4eb2a4535b3a9e2761a5d11              144 Release
+ 3e3d05a6396d2072dc0cb83da151712316fcfc33             4562 Packages
+ f4e8558392edd052c1eb16e1a2ab93bdaa5adb7e             1648 Packages.gz
+ 311a1ae78d6415fa86fc83a1bcaf16d6de4e4433              144 Release
 SHA256:
- 1deea6a759c9c0f9bd361bfebcf4cab9a1f2c41f1e266d8ddf7ec60ef4df23f3             3058 Packages
- 28a63953a68ea9d830029b8b4249598d19853fff6722829e851068ef2255a3ba             1265 Packages.gz
- 1030e913d6273b0f7763e2dba9cf8acac68e9b29cef89f2e6b72abbaaabecc5a              144 Release
+ eafaf13298da7a5a1f80938447ae6640a306fd26afb9d6ff563a43f671f32c27             4562 Packages
+ 53fb6db1e121906a08ab6f28ed6ea9e233bedc66f97c33693112bed2489162c2             1648 Packages.gz
+ e0e78bf1cd55a9fcb4a57969e6e7119f9b15f3aa1d6bc036c7ca8e9184dcf562              144 Release
 SHA512:
- a105fcdb1cfd30fcb6572db5f32937638c8a826ac20819778f63ccb58ae02dbcded6c81216778b822c329e4aa1297997de237bf89f25735404c8b1519c841b92             3058 Packages
- 031ae1b8064ffec6f75a63959e7c57794e69150721125613920b34d455b01703922c71bfa91572e1f99ff16136675a183cc14008c03719a9f718e88cef7e9c88             1265 Packages.gz
- 45c7991529d909332464833167ef285406e391c0a1bb75c27305026713c0c2df3590c0be480bd1894cd3318454118559474b09a9e5e6b30edc14ae040331fc08              144 Release
+ fa08162dfb5f5fcd3c8734f37ba0ff73231ee98c1bca8d00dc02dadec47c51c0020f55215cb47a9d5cd05a05535b5eab5368aa9b6353b6b3771b1b55d846996a             4562 Packages
+ 1340345b46743a25c32184ee07d816f779871c8adab0f1ab143b3cc3cf59ded45aa2f3867c148617174bfff5ffc5e87d3cfc3e72d4df9f5115666259e67f8ad6             1648 Packages.gz
+ 35ba0aec87cb7560b2fb2b4234e11aff31a9410dd87fa029acaf8a9b0a70e701d4c8db1d32e01e7375b06d81e9fb50080d25cfeb36b785fc8ccf296c7b480d01              144 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEoPBEvh7HmbputpbuZB+0x7jd4awFAmsvCVUACgkQZB+0x7jd
-4ayNDg/+IrlmndQDMXEDfZwx7yhknRozKtGKT6ouPy8x3BskfKP0/6TBWArihpKy
-tpJBQbbAsEg3sJG46IlUP3nsaL7s9V/8i/sIZVcp+j2MPXqJi7gu7vipAAGJlvi8
-IduUXeCUYqiCNB5Z6nbrvbEjYvSPeqlzF29GHuTZ6JSXO1qpW+AWkzYn5lCn2HK0
-rnr0I3x7KLMnZ/mWZo67UHC49ZDuw4JbtbdAPBSERKQPqd7xiSxR+jcqhb06lUe5
-NSeiPM4+dIj3PIxVyjO+nLZtItNlCLo9b9Iii6Z7U8FBRweogxHWHvBjManq+TqQ
-LSBQaPwpd27LcTIYwe3rWNmraQ4X+N4UCzBAD9a5kyBVVi0F3zGVBnJIF1sV+8P9
-mf5iLWl6DH5YRKOI2Brdnpv56Chte9inpdDZzr/hdXPdyRA7IEUKdZwQtjYifAcI
-wrwXR5ZDn4urx9Y8OV8YgMUWnjmgfKrANKWFUoR7VAe3pD8jrl7kvizB0GcbJfuA
-ioFUteYY56bvUfO19t3eejNlJXzvhu0EJ9eImSXNGVRvrR+pXGyAQgp9cXkxAoNq
-NfrvarAOh2urmZzYWZDYa6tUiUVaHe7NUYFAhzN+BSQP51ClPvCgPK6OXkFbWuBS
-nGiW3UmvK+ohUBTAJ2SyvRs70oeUm0LHtK/g4pJft3Ux8ANHtKE=
-=zHc1
+iQIzBAEBCgAdFiEEoPBEvh7HmbputpbuZB+0x7jd4awFAmswkIIACgkQZB+0x7jd
+4ayWCg//Q/PFhuKwCzpBHWZS3EEtvJcmVhMXQD8PfR8lmG2jRvijCGKs3WH9I5Db
+Q94roClYFWtumisZAoe/xgthBwFMDFT7Xs8Y+u4s4QXbm6PAU5IKsPhxspwTpxW3
+Acp+k2plmcGevPRai2TudQWbZOQpXXKO8ous6ZBElXwSarTsLUtG+drYNQGqwuP9
+uTRAt95eeMqxfPzSvOvEE0dbCTNgiPsXT4ZAATU9UP7AcTN8cEH+mQIqkHW13Rsz
+vnHxM+kSRSe1RWVP8FWvUqLf+eT6pmJXigYvOPYpOwJ6RMACxJfA0N6PqgiMyHbr
+aEmnF8w19qyZku4KA+CQcAuV8SwQXnRCRITL+iVe2VaBcDLqhaFSjUhb4h3c5YpP
+pOTRF4CNUuJHe6xLoo1E/gEX0aHd3rVDHI3eL5dAu+Y9KTVHmr4uChWKAZRjhjCl
+xmVF2ebW5X9ZBtpjAPfIzNgcyjSXp5bCt9bE1fQ2Ikpo7YJtGqADNh2XHDqY815V
+gMhl4uOSU2vZx29TwGc8/bLv7KqCPDBLnY5wMmFjxlw+Y8bPSX/9cqbq73qF1Yk4
++c56RnZiZtdH05Emh8uhA5ntZp3nustnY/GmLNig8ywfPSr45f0NaomlsajM1Z/T
+Fp8myMBxCQaQTPbZodBpveF/SIZykxNQ/pAnFAiJ4y01Pfifjao=
+=4gha
 -----END PGP SIGNATURE-----
