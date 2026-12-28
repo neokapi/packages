@@ -110,3 +110,41 @@ Description: neokapi on your machine: the kapi command line.
  Installs kapi and its kgrep, ksed, kcat and kconv aliases, which are
  symlinks to the same binary.
 
+Package: kapi-cli
+Architecture: amd64
+Version: 1.6.0
+Priority: optional
+Section: utils
+Maintainer: neokapi <release-bot@neokapi.dev>
+Installed-Size: 84867
+Depends: libc6 (>= 2.28), libstdc++6
+Filename: pool/kapi-cli_1.6.0_amd64.deb
+Size: 33554990
+MD5sum: 8b5aac4a1377f8570b60bfc54165821c
+SHA1: 4e7a072db5c65554d867ca1ed1c751a0b5afadda
+SHA256: a782b7d425d3ac2f60f19fff9cf656d92ab28f44622aa729d0465020e80bf4a7
+SHA512: 58ddc2669ec726ec612dc709ea6599e4aec79e26bffa744e8e079355c4f60cddc7e179ff900b05ada9b46ad9d029675059578bcb195f173475533f28b1021c05
+Homepage: https://github.com/neokapi/neokapi
+Description: neokapi on your machine: the kapi command line.
+ Installs kapi and its kgrep, ksed, kcat and kconv aliases, which are
+ symlinks to the same binary.
+
+Package: kapi-cli
+Architecture: arm64
+Version: 1.6.0
+Priority: optional
+Section: utils
+Maintainer: neokapi <release-bot@neokapi.dev>
+Installed-Size: 78308
+Depends: libc6 (>= 2.28), libstdc++6
+Filename: pool/kapi-cli_1.6.0_arm64.deb
+Size: 30938446
+MD5sum: 3f68c78a4a7dd91534f37f463923ce39
+SHA1: 3e40264480527f12c56c69101e1202b28df1f07f
+SHA256: 79954863959ed4eb5f16ccd4357a3812e79500f190f3485220d953952a021091
+SHA512: 4915d08e2facb4883eaf6260a64dff0339c6d939ed18ccc4def0c2321d0878e0cfa6161ede237d35675327d24c577c265d2b5fd6ad19b50fc36ecfbdb61e9d14
+Homepage: https://github.com/neokapi/neokapi
+Description: neokapi on your machine: the kapi command line.
+ Installs kapi and its kgrep, ksed, kcat and kconv aliases, which are
+ symlinks to the same binary.
+
